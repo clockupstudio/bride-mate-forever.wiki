@@ -1,0 +1,2 @@
+# Links
+[Designing GB](https://itch.io/jam/gbjam-5/topic/41384/the-actual-gb-limits)
